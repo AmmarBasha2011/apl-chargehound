@@ -1,20 +1,20 @@
 {
-  "name": "chargehound",
-  "package": "chargehound",
-  "version": "1.0.0",
-  "title": "مكتبة chargehound — مكتبة chargehound للغة APL للغة APL",
-  "description": "مكتبة chargehound للغة APL. كلمات عربية للغة APL تلف حزمة chargehound.",
-  "entry": "chargehound_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chargehound"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chargehound"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chargehound"
+ "name": "chargehound",
+ "package": "chargehound",
+ "version": "1.0.0",
+ "title": "مكتبة chargehound للغة APL",
+ "description": "مكتبة chargehound للغة APL. كلمات عربية للغة APL تلف حزمة chargehound.",
+ "entry": "chargehound_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chargehound"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chargehound"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chargehound"
 }

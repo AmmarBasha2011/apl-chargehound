@@ -3,7 +3,7 @@
  "package": "chargehound",
  "version": "1.0.0",
  "title": "مكتبة chargehound للغة APL",
- "description": "مكتبة chargehound للغة APL. كلمات عربية للغة APL تلف حزمة chargehound.",
+ "description": "التعامل مع Chargehound بأسماء عربية: بناء الطلبات، وتحليل الردود، وتكوين الروابط.",
  "entry": "chargehound_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
